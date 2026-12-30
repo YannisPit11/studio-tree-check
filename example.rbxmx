@@ -1,0 +1,14 @@
+<roblox version="4">
+  <Item class="Folder" referent="A">
+    <Properties><string name="Name">Lobby</string></Properties>
+    <Item class="ModuleScript" referent="B">
+      <Properties><string name="Name">Doors</string></Properties>
+    </Item>
+    <Item class="ObjectValue" referent="C">
+      <Properties>
+        <string name="Name">Doors</string>
+        <Ref name="Value">D</Ref>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>
